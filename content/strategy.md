@@ -42,16 +42,18 @@ Target feel:
 
 ## Visual Identity
 
-We should create a consistent visual system before designing the profile banner and post graphics.
+Brand system: see `BRAND.md`.
 
-Consistency should come from:
-- a small core color palette
-- 1–2 typography choices
-- repeatable spacing/layout rules
-- consistent graphic treatment
-- recognizable use of accent color
+Core visual signature:
+- Primary orange: #FF8506
+- Charcoal black: #121416
+- Soft white: #F7F7F5
+- Graphite gray: #555A5E
+- Muted light gray: #B8BDC1
+- Primary font: Poppins
+- Secondary font: Inter
 
-Do NOT force every post to look identical.
+Visual consistency should come from color, typography, spacing and accent treatment — not from making every post use the same template.
 
 Different content can use:
 - screenshots
@@ -61,15 +63,7 @@ Different content can use:
 - diagrams
 - memes when appropriate
 
-The brand colors and typography should act as a visual signature, not a cage.
-
-Recommended approach:
-- 1 primary brand color
-- 1 accent color
-- 1 dark neutral
-- 1 light neutral
-- 1 primary typeface
-- optional secondary typeface
+The brand should feel recognizable but flexible.
 
 ## Principles
 - Real experience over generic advice
