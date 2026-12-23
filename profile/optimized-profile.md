@@ -13,7 +13,7 @@ Make the profile immediately communicate practical SEO experience and a clear fo
 ## Headline
 
 ### Recommended
-SEO Specialist | On-Page SEO, Technical SEO & Keyword Research | Organic Growth
+SEO Specialist | Technical SEO, On-Page SEO & Keyword Research | Google Search Console
 
 Why this version:
 - SEO Specialist appears first.
