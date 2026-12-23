@@ -26,20 +26,30 @@ Why this version:
 
 ## Banner
 
-### Recommended direction
-Clean, professional, SEO-focused, but with personality.
+### Current direction
+Personal, confident, professional, slightly playful.
 
-### Recommended banner text
-MAKING SEARCH MAKE SENSE.
+### Banner text
+Hi, I am Saif —
+trying to make LinkedIn a little less boring.
 
-### Personal secondary line
-And making LinkedIn a little less boring along the way.
+### Design system
+- Dark charcoal background: #121416
+- Primary orange: #FF8506
+- White: #F7F7F5
+- Low-opacity graphite line-art: #555A5E
+- Primary font: Poppins
+- “Hi, I am” in Poppins Light/Regular
+- “Saif” in Poppins ExtraBold with orange emphasis
+- Supporting line in Poppins Medium/SemiBold
+- “LinkedIn” may appear inside an orange rounded highlight
 
 ### Design notes
-- Remove the current “I’m still learning” banner.
-- Avoid generic SEO charts, fake dashboards, and excessive logos/icons.
-- Use bold typography and a clean visual identity.
-- The banner should feel professional but noticeably less corporate than a standard SEO profile.
+- Keep both text lines visually close so they read as one connected thought.
+- Keep the background graphics subtle and secondary.
+- Use marketing/search/analytics-related line art across the background.
+- Avoid generic corporate styling.
+- Keep important text clear of LinkedIn interface/profile-photo overlap zones.
 
 ---
 
